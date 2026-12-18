@@ -4,288 +4,978 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rushikesh Vala | Digital Marketing & Video Creator</title>
-<meta name="description" content="Rushikesh Vala - Digital Marketing Specialist, Social Media Manager, Video Shooter and Editor based in Surat, Gujarat.">
+
+<title>Rushikesh Vala | Digital Marketing Specialist & Video Editor</title>
+
+<meta name="description" content="Rushikesh Vala is a Digital Marketing Specialist, Social Media Manager, Video Shooter and Editor based in Surat, Gujarat, India.">
+<meta name="keywords" content="Rushikesh Vala, Digital Marketing, Video Editor, Video Shooter, Social Media Manager, SEO, Google Ads, Surat">
+<meta name="author" content="Rushikesh Vala">
+<meta name="robots" content="index, follow">
 <meta name="theme-color" content="#090b12">
 
+<meta property="og:title" content="Rushikesh Vala | Digital Marketing & Video Creator">
+<meta property="og:description" content="Explore my digital marketing, social media and video editing work.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="IMG_6797.jpg">
+
+<link rel="icon" href="IMG_6797.jpg" type="image/jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rushikesh Vala",
+  "jobTitle": "Digital Marketing Specialist and Video Editor",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Surat",
+    "addressRegion": "Gujarat",
+    "addressCountry": "IN"
+  },
+  "email": "valarushikesh1278@gmail.com",
+  "telephone": "+919687336527",
+  "sameAs": [
+    "https://www.instagram.com/yaa.itz_rushikesh/",
+    "https://www.linkedin.com/in/rushikesh-vala-273a4936a/"
+  ]
+}
+</script>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- font-family:Arial,sans-serif;
- background:#090b12;color:#f5f5f5;
- line-height:1.7;
+:root {
+  --bg: #090b12;
+  --surface: #121624;
+  --surface2: #191f30;
+  --text: #f5f6ff;
+  --muted: #a5a9bb;
+  --accent: #8b9cff;
+  --accent2: #b58cff;
+  --border: #292f43;
+  --shadow: rgba(0,0,0,.2);
 }
-a{text-decoration:none;color:inherit}
-nav{
- display:flex;justify-content:space-between;
- align-items:center;padding:22px 8%;
- position:sticky;top:0;background:#090b12;
- border-bottom:1px solid #242633;z-index:10;
+
+body.light {
+  --bg: #f5f6fc;
+  --surface: #ffffff;
+  --surface2: #eceefa;
+  --text: #171a29;
+  --muted: #62677a;
+  --accent: #526be8;
+  --accent2: #8655d6;
+  --border: #dfe2ef;
+  --shadow: rgba(20,30,70,.08);
 }
-.logo{font-size:23px;font-weight:bold;color:#8b9cff}
-nav ul{display:flex;gap:22px;list-style:none}
-nav a:hover{color:#8b9cff}
-section{padding:85px 10%;scroll-margin-top:75px}
-.hero{
- min-height:85vh;display:flex;align-items:center;
- justify-content:space-between;gap:40px;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.15}
-.hero h1 span{color:#8b9cff}
-.hero p{color:#b8b8c5;margin:20px 0;max-width:550px}
-.tag{color:#8b9cff;font-weight:bold;letter-spacing:2px}
-.btn{
- display:inline-block;background:#778bff;color:#080a12;
- padding:12px 25px;border-radius:7px;
- font-weight:bold;margin:8px 8px 0 0;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
-.btn:hover{background:#a5b1ff}
+
+body {
+  font-family: 'DM Sans', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  transition: background .3s, color .3s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+.container {
+  width: 84%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+section {
+  padding: 90px 0;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 35px;
+}
+
+.section-title span {
+  color: var(--accent);
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 650px;
+  margin-top: -22px;
+  margin-bottom: 30px;
+}
+
+/* NAVBAR */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 17px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  transition: background .3s;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 23px;
+  align-items: center;
+}
+
+nav ul a {
+  font-size: 14px;
+  color: var(--muted);
+  transition: .3s;
+}
+
+nav ul a:hover {
+  color: var(--accent);
+}
+
+.theme-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 9px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 700px;
+  animation: slideUp 1s ease;
+}
+
+.tag {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.15;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero h3 {
+  font-size: clamp(18px, 2vw, 23px);
+  font-weight: 600;
+}
+
+.hero p {
+  color: var(--muted);
+  margin: 20px 0;
+  max-width: 620px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(120deg, var(--accent), var(--accent2));
+  color: #090b12;
+  padding: 12px 23px;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px var(--shadow);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--accent);
+}
 
 .profile {
-  width: 240px;
-  height: 240px;
+  width: 270px;
+  height: 270px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center;
-  border: 5px solid #30375e;
+  border: 6px solid var(--border);
+  box-shadow: 0 0 45px rgba(139,156,255,.22);
+  animation: float 4s ease-in-out infinite;
   flex-shrink: 0;
-  display: block;
-  background: #121520;
 }
 
-@media(max-width:700px) {
+.hero-glow {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  background: var(--accent);
+  opacity: .08;
+  filter: blur(100px);
+  right: 5%;
+  top: 20%;
+  pointer-events: none;
+}
+
+/* BUTTONS */
+
+.small-label {
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* ABOUT */
+
+.about-text {
+  color: var(--muted);
+  max-width: 900px;
+  font-size: 17px;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: var(--surface);
+  padding: 27px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  transition: .3s;
+  box-shadow: 0 8px 25px var(--shadow);
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: var(--accent);
+}
+
+.card h3 {
+  color: var(--accent);
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.card .role {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--text);
+}
+
+/* SKILLS */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.skills span {
+  padding: 11px 19px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.skills span:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+  border-left: 3px solid var(--accent);
+}
+
+/* VIDEO PORTFOLIO */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 23px;
+}
+
+.video-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.video-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.video-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: #000;
+  object-fit: cover;
+}
+
+.video-info {
+  padding: 20px;
+}
+
+.video-info h3 {
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.video-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: var(--muted);
+  margin: 10px 0;
+}
+
+.contact-buttons {
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-form {
+  max-width: 650px;
+  margin: 35px auto 0;
+  background: var(--surface);
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent);
+}
+
+.contact-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact-form button {
+  margin-top: 18px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  right: 23px;
+  bottom: 23px;
+  z-index: 90;
+  background: #25d366;
+  color: #fff;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 25px;
+  font-weight: 800;
+  box-shadow: 0 5px 20px rgba(0,0,0,.25);
+  transition: .3s;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  nav {
+    flex-direction: column;
+    padding: 15px 5%;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+  }
+
+  nav ul a {
+    font-size: 13px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    justify-content: center;
+    min-height: auto;
+    padding: 80px 0;
+  }
+
+  .hero p {
+    margin: 20px auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .profile {
+    width: 205px;
+    height: 205px;
+  }
+
+  .container {
+    width: 88%;
+  }
+
+  section {
+    padding: 65px 0;
+  }
+}
+
+@media(max-width:450px) {
+  .section-title {
+    font-size: 29px;
+  }
+
   .profile {
     width: 175px;
     height: 175px;
   }
+
+  .contact-form {
+    padding: 20px;
+  }
 }
 
-h2{font-size:34px;margin-bottom:25px}
-h2 span{color:#8b9cff}
-.about p{color:#b8b8c5;max-width:850px}
-.cards{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:20px;
-}
-.card{
- background:#121520;padding:25px;border:1px solid #282d40;
- border-radius:12px;transition:.3s;
-}
-.card:hover{transform:translateY(-5px);border-color:#778bff}
-.card h3{color:#a3b0ff;margin-bottom:12px}
-.card p{color:#b8b8c5;font-size:15px}
-.skills{display:flex;flex-wrap:wrap;gap:12px}
-.skills span{
- padding:10px 17px;background:#171c2d;
- border:1px solid #333b60;border-radius:6px;
-}
-.contact{text-align:center}
-.contact p{color:#b8b8c5;margin:10px}
-footer{
- text-align:center;padding:25px;
- border-top:1px solid #282d40;color:#9294a3;
-}
-@media(max-width:700px){
- nav{flex-direction:column;gap:15px}
- nav ul{flex-wrap:wrap;justify-content:center;gap:13px}
- section{padding:65px 7%}
- .hero{flex-direction:column-reverse;text-align:center;justify-content:center}
- .hero p{margin:18px auto}
- .profile{width:175px;height:175px;font-size:48px}
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- NAVBAR -->
+
 <nav>
- <div class="logo">Rushikesh.</div>
- <ul>
-  <li><a href="#home">Home</a></li>
-  <li><a href="#about">About</a></li>
-  <li><a href="#services">Services</a></li>
-  <li><a href="#skills">Skills</a></li>
-  <li><a href="#experience">Experience</a></li>
-  <li><a href="#contact">Contact</a></li>
- </ul>
+  <a href="#home" class="logo">Rushikesh.</a>
+
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <button class="theme-btn" id="themeToggle" aria-label="Toggle color theme">
+    ☀️ / 🌙
+  </button>
 </nav>
 
-<section class="hero" id="home">
- <div>
-  <div class="tag">HELLO, I'M</div>
-  <h1>Rushikesh <span>Vala</span></h1>
-  <h3>Digital Marketing Specialist | Social Media Manager | Video Shooter & Editor</h3>
-<p>
-   I work in Digital Marketing, Social Media Management,
-   Video Shooting, Video Editing and Content Creation.
-   Based in Surat, Gujarat, India.
-  </p>
-  <a href="#contact" class="btn">Contact Me</a>
-  <a href="#about" class="btn">Explore More</a>
- </div>
- <img src="IMG_6797.jpg" alt="Rushikesh Vala" class="profile">
+<!-- HERO -->
+
+<section class="hero container" id="home">
+
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <div class="tag">HELLO, I'M</div>
+
+    <h1>Rushikesh <span>Vala</span></h1>
+
+    <h3>Digital Marketing Specialist | Social Media Manager | Video Shooter & Editor</h3>
+
+    <p>
+      I am a passionate Digital Marketing Specialist and Creative
+      Content Creator based in Surat, Gujarat, India. I specialize
+      in building online brand presence through strategic digital
+      marketing, social media management, SEO, and Google Ads.
+
+      Along with digital marketing, I have a strong interest in
+      visual storytelling through video shooting, creative reel
+      production, and professional video editing. I enjoy turning
+      ideas into engaging content that helps brands connect with
+      their audience.
+
+      My goal is to combine creativity with digital strategies
+      to help businesses grow, improve their online visibility,
+      and build a strong digital identity.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#contact" class="btn">Let's Connect</a>
+      <a href="#portfolio" class="btn btn-outline">View My Work</a>
+      <a href="resume.pdf" class="btn btn-outline" download>Download Resume ↓</a>
+    </div>
+  </div>
+
+  <img src="IMG_6797.jpg" alt="Rushikesh Vala - Digital Marketing Specialist and Video Editor" class="profile">
+
 </section>
 
-<section class="about" id="about">
- <h2>About <span>Me</span></h2>
-<p>
-  I am a passionate Digital Marketing Specialist and Creative
-  Content Creator based in Surat, Gujarat, India. I specialize
-  in building online brand presence through strategic digital
-  marketing, social media management, SEO, and Google Ads.
+<!-- ABOUT -->
 
-  Along with digital marketing, I have a strong interest in
-  visual storytelling through video shooting, creative reel
-  production, and professional video editing. I enjoy turning
-  ideas into engaging content that helps brands connect with
-  their audience.
+<section id="about">
+  <div class="container reveal">
 
-  My goal is to combine creativity with digital strategies
-  to help businesses grow, improve their online visibility,
-  and build a strong digital identity.
-</p>
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <p class="about-text">
+      I'm Rushikesh Vala, a Digital Marketing enthusiast
+      from Surat, Gujarat. I am interested in helping brands
+      build their online presence through digital marketing,
+      social media strategies and creative content.
+
+      I also work on video shooting and video editing
+      for engaging social media content. I enjoy learning
+      new skills, exploring creative ideas and developing
+      content that makes a meaningful impact.
+    </p>
+
+  </div>
 </section>
+
+<!-- SERVICES -->
 
 <section id="services">
- <h2>My <span>Services</span></h2>
- <div class="cards">
-  <div class="card">
-   <h3>Digital Marketing</h3>
-   <p>Online marketing strategies and brand promotion.</p>
+  <div class="container reveal">
+
+    <h2 class="section-title">My <span>Services</span></h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Digital Marketing</h3>
+        <p>Online marketing strategies and brand promotion.</p>
+      </div>
+
+      <div class="card">
+        <h3>Social Media Management</h3>
+        <p>Social media planning, management and content strategies.</p>
+      </div>
+
+      <div class="card">
+        <h3>Video Shooting</h3>
+        <p>Creative video shooting for reels and social media.</p>
+      </div>
+
+      <div class="card">
+        <h3>Video Editing</h3>
+        <p>Reels, promotional videos and engaging video edits.</p>
+      </div>
+
+      <div class="card">
+        <h3>SEO</h3>
+        <p>Search engine optimization and website visibility.</p>
+      </div>
+
+      <div class="card">
+        <h3>Google Ads</h3>
+        <p>Online advertising and campaign management.</p>
+      </div>
+
+    </div>
   </div>
-  <div class="card">
-   <h3>Social Media Management</h3>
-   <p>Social media planning, management and content.</p>
-  </div>
-  <div class="card">
-   <h3>Video Shooting</h3>
-   <p>Creative video shooting for reels and social media.</p>
-  </div>
-  <div class="card">
-   <h3>Video Editing</h3>
-   <p>Reels, promotional videos and engaging edits.</p>
-  </div>
-  <div class="card">
-   <h3>SEO</h3>
-   <p>Search engine optimization and website visibility.</p>
-  </div>
-  <div class="card">
-   <h3>Google Ads</h3>
-   <p>Online advertising and campaign management.</p>
-  </div>
- </div>
 </section>
+
+<!-- SKILLS -->
 
 <section id="skills">
- <h2>My <span>Skills</span></h2>
- <div class="skills">
-  <span>Digital Marketing</span>
-  <span>SEO</span>
-  <span>Google Ads</span>
-  <span>Social Media Management</span>
-  <span>Lead Generation</span>
-  <span>Creative Writing</span>
-  <span>Video Shooting</span>
-  <span>Video Editing</span>
-  <span>Content Creation</span>
-  <span>Canva</span>
-  <span>Photoshop</span>
-  <span>Premiere Pro</span>
- </div>
+  <div class="container reveal">
+
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="skills">
+      <span>Digital Marketing</span>
+      <span>SEO</span>
+      <span>Google Ads</span>
+      <span>Social Media Management</span>
+      <span>Lead Generation</span>
+      <span>Creative Writing</span>
+      <span>Video Shooting</span>
+      <span>Video Editing</span>
+      <span>Content Creation</span>
+      <span>Canva</span>
+      <span>Photoshop</span>
+      <span>Premiere Pro</span>
+    </div>
+
+  </div>
 </section>
 
+<!-- EXPERIENCE -->
 
 <section id="experience">
-  <h2>Work <span>Experience</span></h2>
+  <div class="container reveal">
 
-  <div class="cards">
+    <h2 class="section-title">Work <span>Experience</span></h2>
 
-    <div class="card">
-      <h3>Scalelot</h3>
-      <p>Professional work experience at Scalelot.</p>
-      <p><strong>Role:</strong> Add your designation here</p>
+    <div class="cards">
+
+      <div class="card experience-card">
+        <h3>Scalelot</h3>
+        <p>Professional work experience at Scalelot.</p>
+      </div>
+
+      <div class="card experience-card">
+        <h3>WebbyTouch Infotech</h3>
+        <p>Experience in digital marketing and creative work.</p>
+        <p class="role">Role: Digital Marketing / Video Editing</p>
+      </div>
+
+      <div class="card experience-card">
+        <h3>Freelance – School Activities</h3>
+        <p>
+          Edited videos of school games, kids' activities
+          and other school-related content.
+        </p>
+        <p class="role">Work: Freelance Video Editing</p>
+      </div>
+
+      <div class="card experience-card">
+        <h3>Freelance – School Events</h3>
+        <p>
+          Edited videos covering various school events
+          and celebrations, creating engaging highlights.
+        </p>
+        <p class="role">Work: Freelance Video Editing</p>
+      </div>
+
     </div>
-
-    <div class="card">
-      <h3>WebbyTouch Infotech</h3>
-      <p>Experience in digital marketing, creative work and video editing.</p>
-      <p><strong>Role:</strong> Digital Marketing / Video Editing</p>
-    </div>
-
-    <div class="card">
-      <h3>Freelance – School Activity Videos</h3>
-      <p>
-        Edited videos of school activities, including kids
-        participating in different games and activities.
-        Created engaging video content for school events.
-      </p>
-      <p><strong>Work:</strong> Freelance Video Editing</p>
-    </div>
-
-    <div class="card">
-      <h3>Freelance – School Events</h3>
-      <p>
-        Worked on video editing projects covering various
-        school events. Edited event footage into engaging
-        videos and memorable highlights.
-      </p>
-      <p><strong>Work:</strong> Freelance Video Editing</p>
-    </div>
-
   </div>
 </section>
 
+<!-- VIDEO PORTFOLIO -->
 
 <section id="portfolio">
-  <h2>My <span>Portfolio</span></h2>
+  <div class="container reveal">
 
-  <div class="cards">
+    <h2 class="section-title">My <span>Video Portfolio</span></h2>
 
-    <div class="card">
-      <h3>School Sports & Activities</h3>
-      <p>Freelance video editing of school games and kids' activities.</p>
-    </div>
+    <p class="subtitle">
+      A selection of my video editing and creative projects.
+    </p>
 
-    <div class="card">
-      <h3>School Event Highlights</h3>
-      <p>Edited videos covering different school events and celebrations.</p>
-    </div>
+    <div class="video-grid">
 
-    <div class="card">
-      <h3>Social Media Marketing</h3>
-      <p>Creative social media and digital marketing demo projects.</p>
+      <div class="video-card">
+        <video controls preload="metadata">
+          <source src="videos/school-activities.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+
+        <div class="video-info">
+          <h3>School Sports & Activities</h3>
+          <p>Freelance editing of school games and kids' activities.</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <video controls preload="metadata">
+          <source src="videos/school-events.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+
+        <div class="video-info">
+          <h3>School Event Highlights</h3>
+          <p>Video editing of school events and celebrations.</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <video controls preload="metadata">
+          <source src="videos/other-project.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+
+        <div class="video-info">
+          <h3>Creative Video Project</h3>
+          <p>More video editing and creative work.</p>
+        </div>
+      </div>
+
     </div>
 
   </div>
 </section>
 
+<!-- CONTACT -->
 
-<section class="contact" id="contact">
-  <h2>Let's <span>Connect</span></h2>
-  <p>Have a project or collaboration in mind? Let's talk!</p>
+<section id="contact">
+  <div class="container contact reveal">
 
-  <a class="btn"
-     href="https://www.instagram.com/yaa.itz_rushikesh/"
-     target="_blank">Instagram</a>
+    <h2 class="section-title">Let's <span>Connect</span></h2>
 
-  <a class="btn"
-     href="https://www.linkedin.com/in/rushikesh-vala-273a4936a/"
-     target="_blank">LinkedIn</a>
+    <p>Have a project or collaboration in mind? Let's talk!</p>
 
-  <a class="btn"
-     href="mailto:valarushikesh1278@gmail.com">Email Me</a>
+    <div class="contact-buttons">
 
-  <a class="btn"
-     href="tel:+919687336527">Call Me</a>
+      <a class="btn"
+         href="https://www.instagram.com/yaa.itz_rushikesh/"
+         target="_blank"
+         rel="noopener noreferrer">Instagram</a>
 
-  
+      <a class="btn"
+         href="https://www.linkedin.com/in/rushikesh-vala-273a4936a/"
+         target="_blank"
+         rel="noopener noreferrer">LinkedIn</a>
+
+      <a class="btn"
+         href="mailto:valarushikesh1278@gmail.com">Email Me</a>
+
+      <a class="btn"
+         href="tel:+919687336527">Call Me</a>
+
+    </div>
+
+    <p>📧 valarushikesh1278@gmail.com</p>
+    <p>📱 +91 9687336527</p>
+    <p>📍 Surat, Gujarat, India</p>
+
+    <!-- CONTACT FORM -->
+
+    <form class="contact-form" id="contactForm">
+
+      <h3>Send Me a Message</h3>
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" placeholder="Write your message..." required></textarea>
+
+      <button type="submit" class="btn">Send Message →</button>
+
+    </form>
+
+  </div>
 </section>
 
+<!-- FOOTER -->
 
 <footer>
- <p>© 2026 Rushikesh Vala. All Rights Reserved.</p>
+  <p>© 2026 Rushikesh Vala. All Rights Reserved.</p>
+  <p>Designed with creativity and passion.</p>
 </footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a class="whatsapp"
+   href="https://wa.me/919687336527"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with me on WhatsApp"
+   title="Chat on WhatsApp">W</a>
+
+<script>
+
+// DARK / LIGHT MODE
+
+const themeToggle = document.getElementById("themeToggle");
+
+if (localStorage.getItem("portfolio-theme") === "light") {
+  document.body.classList.add("light");
+}
+
+themeToggle.addEventListener("click", function() {
+  document.body.classList.toggle("light");
+
+  const theme = document.body.classList.contains("light")
+    ? "light"
+    : "dark";
+
+  localStorage.setItem("portfolio-theme", theme);
+});
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("active");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// CONTACT FORM - OPENS EMAIL APP
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  const subject = encodeURIComponent("Portfolio Contact - " + name);
+
+  const body = encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\n\nMessage:\n" + message
+  );
+
+  window.location.href =
+    "mailto:valarushikesh1278@gmail.com?subject=" +
+    subject + "&body=" + body;
+});
+
+</script>
 
 </body>
 </html>
