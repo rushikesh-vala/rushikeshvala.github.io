@@ -353,48 +353,6 @@ nav ul a:hover {
   border-left: 3px solid var(--accent);
 }
 
-/* VIDEO PORTFOLIO */
-
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 23px;
-}
-
-.video-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  overflow: hidden;
-  transition: .3s;
-}
-
-.video-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--accent);
-}
-
-.video-card video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16/9;
-  background: #000;
-  object-fit: cover;
-}
-
-.video-info {
-  padding: 20px;
-}
-
-.video-info h3 {
-  color: var(--accent);
-  margin-bottom: 8px;
-}
-
-.video-info p {
-  color: var(--muted);
-  font-size: 14px;
-}
 
 /* CONTACT */
 
@@ -611,7 +569,6 @@ footer {
     <li><a href="#services">Services</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
-    <li><a href="#portfolio">Portfolio</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 
@@ -652,7 +609,6 @@ footer {
 
     <div class="hero-buttons">
       <a href="#contact" class="btn">Let's Connect</a>
-      <a href="#portfolio" class="btn btn-outline">View My Work</a>
       <a href="resume.pdf" class="btn btn-outline" download>Download Resume ↓</a>
     </div>
   </div>
@@ -793,59 +749,6 @@ footer {
   </div>
 </section>
 
-<!-- VIDEO PORTFOLIO -->
-
-<section id="portfolio">
-  <div class="container reveal">
-
-    <h2 class="section-title">My <span>Video Portfolio</span></h2>
-
-    <p class="subtitle">
-      A selection of my video editing and creative projects.
-    </p>
-
-    <div class="video-grid">
-
-      <div class="video-card">
-        <video controls preload="metadata">
-          <source src="videos/school-activities.mp4" type="video/mp4">
-          Your browser does not support video playback.
-        </video>
-
-        <div class="video-info">
-          <h3>School Sports & Activities</h3>
-          <p>Freelance editing of school games and kids' activities.</p>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <video controls preload="metadata">
-          <source src="videos/school-events.mp4" type="video/mp4">
-          Your browser does not support video playback.
-        </video>
-
-        <div class="video-info">
-          <h3>School Event Highlights</h3>
-          <p>Video editing of school events and celebrations.</p>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <video controls preload="metadata">
-          <source src="videos/other-project.mp4" type="video/mp4">
-          Your browser does not support video playback.
-        </video>
-
-        <div class="video-info">
-          <h3>Creative Video Project</h3>
-          <p>More video editing and creative work.</p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
 
 <!-- CONTACT -->
 
